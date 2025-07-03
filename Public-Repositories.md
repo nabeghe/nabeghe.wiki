@@ -16,7 +16,7 @@ Here, I’m sharing a categorized list of the repositories I’ve publicly relea
 
 ## .NET Desktop Sowftwares:
 * [AutoCopyUSB](https://github.com/nabeghe/AutoCopyUSB)
-* [MaterialDesignPallete](https://github.com/nabeghe/MaterialDesignPallete)PackagingWaste
+* [MaterialDesignPallete](https://github.com/nabeghe/MaterialDesignPallete)
 
 ## Game Modes
 * [GTA5_FreeMusic](https://github.com/nabeghe/GTA5_FreeMusic)
