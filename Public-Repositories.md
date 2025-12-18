@@ -2,6 +2,7 @@ Here, I’m sharing a categorized list of the repositories I’ve publicly relea
 
 ## PHP Libraries:
 * [helpers](https://github.com/nabeghe/helpers-php)
+* [configurator](https://github.com/nabeghe/configurator-php)
 * [light-localization](https://github.com/nabeghe/light-localization)
 * [hooker](https://github.com/nabeghe/hooker)
 * [file-hooker](https://github.com/nabeghe/file-hooker)
