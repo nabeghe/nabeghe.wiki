@@ -1,6 +1,6 @@
 Here, I’m sharing a categorized list of the repositories I’ve publicly released on GitHub.
 
-## PHP Libraries:
+## PHP Libraries
 * [helpers](https://github.com/nabeghe/helpers-php)
 * [configurator](https://github.com/nabeghe/configurator-php)
 * [light-localization](https://github.com/nabeghe/light-localization)
@@ -11,16 +11,16 @@ Here, I’m sharing a categorized list of the repositories I’ve publicly relea
 * [file-hooker](https://github.com/nabeghe/file-hooker)
 * [nohtml](https://github.com/nabeghe/nohtml-php)
 
-### - Deprecated:
+### - Deprecated
 * [chill-config](https://github.com/nabeghe/chill-config-php)
 
-## Alpinejs Plugins:
+## Alpinejs Plugins
 * [alpine-portal](https://github.com/nabeghe/alpine-portal)
 
-## JavaScript Libraries:
+## JavaScript Libraries
 * [grunt-auto](https://github.com/nabeghe/grunt-auto)
 
-## .NET Desktop Sowftwares:
+## .NET Desktop Sowftwares
 * [AutoCopyUSB](https://github.com/nabeghe/AutoCopyUSB)
 * [MaterialDesignPallete](https://github.com/nabeghe/MaterialDesignPallete)
 
