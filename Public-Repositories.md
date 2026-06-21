@@ -1,7 +1,7 @@
 Here, I’m sharing a categorized list of the repositories I’ve publicly released on GitHub.
 
 ## Desktop Sowftwares
-* [TDM Desktop](https://github.com/nabeghe/tdm-desktop-releases)
+* [TDM (Telegram Download Manager)](https://github.com/nabeghe/tdm-desktop-releases)
 * [Auto Copy USB](https://github.com/nabeghe/AutoCopyUSB)
 * [Material Design Pallete](https://github.com/nabeghe/MaterialDesignPallete)
 
