@@ -1,6 +1,6 @@
 Here, I’m sharing a categorized list of the repositories I’ve publicly released on GitHub.
 
-## .NET Desktop Sowftwares
+## Desktop Sowftwares
 * [TDM Desktop](https://github.com/nabeghe/tdm-desktop-releases)
 * [Auto Copy USB](https://github.com/nabeghe/AutoCopyUSB)
 * [Material Design Pallete](https://github.com/nabeghe/MaterialDesignPallete)
