@@ -13,6 +13,7 @@ Here, I’m sharing a categorized list of the repositories I’ve publicly relea
 * [alphanum](https://github.com/nabeghe/alphanum-php)
 * [atlin](https://github.com/nabeghe/atlin-php) ⭐
 * [cally](https://github.com/nabeghe/cally-php)
+* [colory](https://github.com/nabeghe/colory-php)
 * [configurator](https://github.com/nabeghe/configurator-php)
 * [confix](https://github.com/nabeghe/confix-php) ⭐
 * [file-hooker](https://github.com/nabeghe/file-hooker)
