@@ -29,7 +29,7 @@ Here, I’m sharing a categorized list of the repositories I’ve publicly relea
 * [nohtml](https://github.com/nabeghe/nohtml-php)
 * [risma](https://github.com/nabeghe/risma-php) ⭐
 ### MISC
-* [marketapp-proxy](https://github.com/nabeghe/marketapp-proxy-php) ⭐
+* [marketapp-proxy](https://github.com/nabeghe/marketapp-proxy-php)
 
 ### Aicrion
 * [container](https://github.com/Aicrion/container-php)
