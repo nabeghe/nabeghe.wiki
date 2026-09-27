@@ -10,7 +10,7 @@ Here, I’m sharing a categorized list of the repositories I’ve publicly relea
 * [Fluxera](https://cafebazaar.ir/app/ir.herminal.app.fluxera) ⭐
 
 ## Game Modes
-* [GTA5 Free Music](https://github.com/nabeghe/GTA5_FreeMusic)
+* [GTA5 Free Music](https://github.com/nabeghe/GTA5_FreeMusic) ⭐
 
 ## PHP Libraries
 
