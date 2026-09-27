@@ -1,7 +1,7 @@
 Here, I’m sharing a categorized list of the repositories I’ve publicly released on GitHub.
 
 ## Desktop Sowftwares
-* [TDM (Telegram Download Manager)](https://github.com/nabeghe/tdm-desktop-releases)
+* [TDM (Telegram Download Manager)](https://github.com/nabeghe/tdm-desktop-releases) ⭐
 * [Auto Copy USB](https://github.com/nabeghe/AutoCopyUSB)
 * [Material Design Pallete](https://github.com/nabeghe/MaterialDesignPallete)
 
@@ -25,11 +25,11 @@ Here, I’m sharing a categorized list of the repositories I’ve publicly relea
 * [container](https://github.com/Aicrion/container-php)
 * [date-converter](https://github.com/Aicrion/date-converter-php)
 * [qrcode](https://github.com/Aicrion/qrcode-php)
-* [rpc-json](https://github.com/Aicrion/rpc-json-php)
+* [rpc-json](https://github.com/Aicrion/rpc-json-php) ⭐
 * [tandroid](https://github.com/Aicrion/tandroid)
 
 ## Alpinejs Plugins
-* [Alpine Portal](https://github.com/nabeghe/alpine-portal)
+* [Alpine Portal](https://github.com/nabeghe/alpine-portal) ⭐
 
 ## JavaScript Libraries
 * [Grunt Auto](https://github.com/nabeghe/grunt-auto) [deprecated]
