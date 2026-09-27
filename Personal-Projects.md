@@ -26,7 +26,9 @@ Here, I’m sharing a categorized list of the repositories I’ve publicly relea
 * [headers-reader](https://github.com/nabeghe/headers-reader-php)
 * [levex](https://github.com/nabeghe/levex-php)
 * [light-localization](https://github.com/nabeghe/light-localization) ⭐
-* [nohtml](https://github.com/nabeghe/nohtml-php)
+* [matcher](https://github.com/nabeghe/matcher-php)
+* [mem](https://github.com/nabeghe/mem-php)
+* [nohtml](https://github.com/nabeghe/nohtml-php) ⭐
 * [risma](https://github.com/nabeghe/risma-php) ⭐
 ### MISC
 * [marketapp-proxy](https://github.com/nabeghe/marketapp-proxy-php)
