@@ -16,7 +16,7 @@ Here, I’m sharing a categorized list of the repositories I’ve publicly relea
 * [colory](https://github.com/nabeghe/colory-php)
 * [configurator](https://github.com/nabeghe/configurator-php)
 * [confix](https://github.com/nabeghe/confix-php) ⭐
-* [file-hooker](https://github.com/nabeghe/file-hooker)
+* [file-hooker](https://github.com/nabeghe/php-file-hooker)
 * [hooker](https://github.com/nabeghe/hooker)
 * [light-localization](https://github.com/nabeghe/light-localization) ⭐
 * [nohtml](https://github.com/nabeghe/nohtml-php)
