@@ -39,6 +39,7 @@ Here are some of my personal projects
 * [stringer](https://github.com/nabeghe/stringer-php)
 * [tepade](https://github.com/nabeghe/tepade-php)
 * [traituctor](https://github.com/nabeghe/traituctor)
+* [wp-shortcodes](https://github.com/nabeghe/wp-shortcodes)
 ### MISC
 * [marketapp-proxy](https://github.com/nabeghe/marketapp-proxy-php)
 
