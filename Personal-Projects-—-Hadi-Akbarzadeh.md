@@ -44,8 +44,8 @@ Here, I’m sharing a categorized list of the repositories I’ve publicly relea
 * [Alpine Portal](https://github.com/nabeghe/alpine-portal) ⭐
 * [Grunt Auto](https://github.com/nabeghe/grunt-auto) [deprecated]
 
-## C# Libraries
-* [Pluginer](https://github.com/nabeghe/Pluginer)
+## [C# Libraries]
+* [Pluginer](https://github.com/nabeghe/Pluginer) [deprecated]
 
 ## [Processing]
 * [Packaging Waste](https://github.com/nabeghe/PackagingWaste)
