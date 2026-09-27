@@ -1,18 +1,18 @@
 Here, I’m sharing a categorized list of the repositories I’ve publicly released on GitHub.
 
-## Desktop Sowftwares
+## [Desktop Sowftwares]
 * [TDM (Telegram Download Manager)](https://github.com/nabeghe/tdm-desktop-releases) ⭐
 * [Auto Copy USB](https://github.com/nabeghe/AutoCopyUSB)
 * [Material Design Pallete](https://github.com/nabeghe/MaterialDesignPallete)
 
-## Android Applications
+## [Android Applications]
 * [Abjad Calculator](https://cafebazaar.ir/app/ir.herminal.kit.abjad)
 * [Fluxera](https://cafebazaar.ir/app/ir.herminal.app.fluxera) ⭐
 
-## Game Modes
+## [Game Modes]
 * [GTA5 Free Music](https://github.com/nabeghe/GTA5_FreeMusic) ⭐
 
-## PHP
+## [PHP]
 ### Libraries
 * [alphanum](https://github.com/nabeghe/alphanum-php)
 * [atlin](https://github.com/nabeghe/atlin-php) ⭐
@@ -38,13 +38,11 @@ Here, I’m sharing a categorized list of the repositories I’ve publicly relea
 * [rpc-json](https://github.com/Aicrion/rpc-json-php) ⭐
 * [tandroid](https://github.com/Aicrion/tandroid)
 
-## Alpinejs Plugins
+## [JavaScript & Typescript]
 * [Alpine Portal](https://github.com/nabeghe/alpine-portal) ⭐
-
-## JavaScript Libraries
 * [Grunt Auto](https://github.com/nabeghe/grunt-auto) [deprecated]
 
-## Processing
+## [Processing]
 * [Packaging Waste](https://github.com/nabeghe/PackagingWaste)
 
 
