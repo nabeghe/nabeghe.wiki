@@ -40,6 +40,7 @@ Here are some of my personal projects
 * [tepade](https://github.com/nabeghe/tepade-php)
 * [traituctor](https://github.com/nabeghe/traituctor)
 * [wp-shortcodes](https://github.com/nabeghe/wp-shortcodes)
+* [yielder](https://github.com/nabeghe/yielder)
 ### MISC
 * [marketapp-proxy](https://github.com/nabeghe/marketapp-proxy-php)
 
