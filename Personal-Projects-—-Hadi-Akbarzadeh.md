@@ -37,6 +37,8 @@ Here, I’m sharing a categorized list of the repositories I’ve publicly relea
 * [shortnum](https://github.com/nabeghe/shortnum-php)
 * [simple-cipher](https://github.com/nabeghe/simple-cipher-php)
 * [stringer](https://github.com/nabeghe/stringer-php)
+* [tepade](https://github.com/nabeghe/tepade-php)
+* [traituctor](https://github.com/nabeghe/traituctor)
 ### MISC
 * [marketapp-proxy](https://github.com/nabeghe/marketapp-proxy-php)
 
