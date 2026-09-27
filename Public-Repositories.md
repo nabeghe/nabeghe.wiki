@@ -9,28 +9,30 @@ Here, I’m sharing a categorized list of the repositories I’ve publicly relea
 * [GTA5 Free Music](https://github.com/nabeghe/GTA5_FreeMusic)
 
 ## PHP Libraries
-* [risma](https://github.com/nabeghe/risma-php)
-* [atlin](https://github.com/nabeghe/atlin-php)
-* [confix](https://github.com/nabeghe/confix-php)
-* [light-localization](https://github.com/nabeghe/light-localization)
-* [aicrion\date-converter](https://github.com/Aicrion/date-converter-php)
-* [aicrion\rpc-json](https://github.com/Aicrion/rpc-json-php)
-* [aicrion\container](https://github.com/Aicrion/container-php)
-* [aicrion\qrcode](https://github.com/Aicrion/qrcode-php)
-* [hooker](https://github.com/nabeghe/hooker)
-* [nohtml](https://github.com/nabeghe/nohtml-php)
-* [configurator](https://github.com/nabeghe/configurator-php)
-* [file-hooker](https://github.com/nabeghe/file-hooker)
-* [tandroid](https://github.com/Aicrion/tandroid)
 
-### - Deprecated
-* [Chill Config](https://github.com/nabeghe/chill-config-php)
+* [alphanum](https://github.com/nabeghe/alphanum-php)
+* [atlin](https://github.com/nabeghe/atlin-php) ⭐
+* [cally](https://github.com/nabeghe/cally-php)
+* [configurator](https://github.com/nabeghe/configurator-php)
+* [confix](https://github.com/nabeghe/confix-php) ⭐
+* [file-hooker](https://github.com/nabeghe/file-hooker)
+* [hooker](https://github.com/nabeghe/hooker)
+* [light-localization](https://github.com/nabeghe/light-localization) ⭐
+* [nohtml](https://github.com/nabeghe/nohtml-php)
+* [risma](https://github.com/nabeghe/risma-php) ⭐
+
+### Aicrion
+* [container](https://github.com/Aicrion/container-php)
+* [date-converter](https://github.com/Aicrion/date-converter-php)
+* [qrcode](https://github.com/Aicrion/qrcode-php)
+* [rpc-json](https://github.com/Aicrion/rpc-json-php)
+* [tandroid](https://github.com/Aicrion/tandroid)
 
 ## Alpinejs Plugins
 * [Alpine Portal](https://github.com/nabeghe/alpine-portal)
 
 ## JavaScript Libraries
-* [Grunt Auto](https://github.com/nabeghe/grunt-auto)
+* [Grunt Auto](https://github.com/nabeghe/grunt-auto) [deprecated]
 
 ## Processing
 * [Packaging Waste](https://github.com/nabeghe/PackagingWaste)
