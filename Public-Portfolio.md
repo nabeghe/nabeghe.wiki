@@ -23,6 +23,7 @@ Here, I’m sharing a categorized list of the repositories I’ve publicly relea
 * [file-hooker](https://github.com/nabeghe/php-file-hooker)
 * [file-size](https://github.com/nabeghe/size-hooker-php)
 * [hooker](https://github.com/nabeghe/hooker)
+* [headers-reader](https://github.com/nabeghe/headers-reader-php) ⭐
 * [light-localization](https://github.com/nabeghe/light-localization) ⭐
 * [nohtml](https://github.com/nabeghe/nohtml-php)
 * [risma](https://github.com/nabeghe/risma-php) ⭐
