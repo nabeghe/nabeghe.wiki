@@ -16,6 +16,7 @@ Here, I’m sharing a categorized list of the repositories I’ve publicly relea
 ### Libraries
 * [alphanum](https://github.com/nabeghe/alphanum-php)
 * [atlin](https://github.com/nabeghe/atlin-php) ⭐
+* [arrayer](https://github.com/nabeghe/arrayer-php)
 * [cally](https://github.com/nabeghe/cally-php)
 * [colory](https://github.com/nabeghe/colory-php)
 * [configurator](https://github.com/nabeghe/configurator-php)
@@ -32,6 +33,10 @@ Here, I’m sharing a categorized list of the repositories I’ve publicly relea
 * [process-finger](https://github.com/nabeghe/process-finger-php)
 * [reflecty](https://github.com/nabeghe/reflecty-php)
 * [risma](https://github.com/nabeghe/risma-php) ⭐
+* [servery](https://github.com/nabeghe/servery-php)
+* [shortnum](https://github.com/nabeghe/shortnum-php)
+* [simple-cipher](https://github.com/nabeghe/simple-cipher-php)
+* [stringer](https://github.com/nabeghe/stringer-php)
 ### MISC
 * [marketapp-proxy](https://github.com/nabeghe/marketapp-proxy-php)
 
