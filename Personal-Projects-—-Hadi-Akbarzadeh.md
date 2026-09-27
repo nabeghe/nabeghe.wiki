@@ -1,4 +1,4 @@
-Here, I’ve listed some of my personal projects
+Here are some of my personal projects
 
 ## [Desktop Sowftwares]
 * [TDM (Telegram Download Manager)](https://github.com/nabeghe/tdm-desktop-releases) ⭐
