@@ -5,6 +5,10 @@ Here, I’m sharing a categorized list of the repositories I’ve publicly relea
 * [Auto Copy USB](https://github.com/nabeghe/AutoCopyUSB)
 * [Material Design Pallete](https://github.com/nabeghe/MaterialDesignPallete)
 
+## Android Applications
+* [Abjad Calculator](https://cafebazaar.ir/app/ir.herminal.kit.abjad)
+* [Fluxera](https://cafebazaar.ir/app/ir.herminal.app.fluxera) ⭐
+
 ## Game Modes
 * [GTA5 Free Music](https://github.com/nabeghe/GTA5_FreeMusic)
 
