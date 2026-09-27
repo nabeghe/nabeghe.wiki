@@ -1,4 +1,4 @@
-Here, I’m sharing a categorized list of the repositories I’ve publicly released on GitHub.
+Here, I’ve listed some of my personal projects
 
 ## [Desktop Sowftwares]
 * [TDM (Telegram Download Manager)](https://github.com/nabeghe/tdm-desktop-releases) ⭐
