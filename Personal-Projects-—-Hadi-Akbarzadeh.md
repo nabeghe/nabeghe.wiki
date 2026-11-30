@@ -44,4 +44,59 @@ Here are some of my personal open-source and closed-source projects.
 | **date-converter** | [github.com/Aicrion/date-converter-php](https://github.com/Aicrion/date-converter-php) |
 | **file-hooker** | [github.com/nabeghe/php-file-hooker](https://github.com/nabeghe/php-file-hooker) |
 | **file-size** | [github.com/nabeghe/size-hooker-php](https://github.com/nabeghe/size-hooker-php) |
-| **hooker** | [github.com/nabeghe/hook
+| **hooker** | [github.com/nabeghe/hooker](https://github.com/nabeghe/hooker) |
+| **headers-reader** | [github.com/nabeghe/headers-reader-php](https://github.com/nabeghe/headers-reader-php) |
+| **levex** | [github.com/nabeghe/levex-php](https://github.com/nabeghe/levex-php) |
+| **matcher** | [github.com/nabeghe/matcher-php](https://github.com/nabeghe/matcher-php) |
+| **mem** | [github.com/nabeghe/mem-php](https://github.com/nabeghe/mem-php) |
+| **process-finger** | [github.com/nabeghe/process-finger-php](https://github.com/nabeghe/process-finger-php) |
+| **qrcode** | [github.com/Aicrion/qrcode-php](https://github.com/Aicrion/qrcode-php) |
+| **reflecty** | [github.com/nabeghe/reflecty-php](https://github.com/nabeghe/reflecty-php) |
+| **servery** | [github.com/nabeghe/servery-php](https://github.com/nabeghe/servery-php) |
+| **shortnum** | [github.com/nabeghe/shortnum-php](https://github.com/nabeghe/shortnum-php) |
+| **simple-cipher** | [github.com/nabeghe/simple-cipher-php](https://github.com/nabeghe/simple-cipher-php) |
+| **stringer** | [github.com/nabeghe/stringer-php](https://github.com/nabeghe/stringer-php) |
+| **tepade** | [github.com/nabeghe/tepade-php](https://github.com/nabeghe/tepade-php) |
+| **traituctor** | [github.com/nabeghe/traituctor](https://github.com/nabeghe/traituctor) |
+| **wp-shortcodes** | [github.com/nabeghe/wp-shortcodes](https://github.com/nabeghe/wp-shortcodes) |
+| **yielder** | [github.com/nabeghe/yielder](https://github.com/nabeghe/yielder) |
+| **tandroid** ![Deprecated](https://img.shields.io/badge/-deprecated-lightgrey) | [github.com/Aicrion/tandroid](https://github.com/Aicrion/tandroid) |
+
+#### MISC
+| Project | Repository |
+| :--- | :--- |
+| **marketapp-proxy** | [github.com/nabeghe/marketapp-proxy-php](https://github.com/nabeghe/marketapp-proxy-php) |
+
+### ⚡ JavaScript & TypeScript
+| Project | Repository |
+| :--- | :--- |
+| **Alpine Portal** ⭐ | [github.com/nabeghe/alpine-portal](https://github.com/nabeghe/alpine-portal) |
+| **Grunt Auto** ![Deprecated](https://img.shields.io/badge/-deprecated-lightgrey) | [github.com/nabeghe/grunt-auto](https://github.com/nabeghe/grunt-auto) |
+
+### 🔷 C# Libraries
+| Project | Repository |
+| :--- | :--- |
+| **Pluginer** ![Deprecated](https://img.shields.io/badge/-deprecated-lightgrey) | [github.com/nabeghe/Pluginer](https://github.com/nabeghe/Pluginer) |
+
+### 🎨 Processing
+| Project | Repository |
+| :--- | :--- |
+| **Packaging Waste** | [github.com/nabeghe/PackagingWaste](https://github.com/nabeghe/PackagingWaste) |
+
+---
+
+## 🔒 Published Closed-Source Projects
+
+### 📱 Android Applications
+| Application | Link |
+| :--- | :--- |
+| **Fluxera** ⭐ | [CafeBazaar](https://cafebazaar.ir/app/ir.herminal.app.fluxera) |
+| **Abjad Calculator** | [CafeBazaar](https://cafebazaar.ir/app/ir.herminal.kit.abjad) |
+
+### 🤖 Telegram Bots / Mini Apps
+| Bot | Link |
+| :--- | :--- |
+| **Full Bot** ⭐ | [t.me/fullbot](https://t.me/fullbot) |
+| **Show Chat ID** ⭐ | [t.me/showchatidbot](https://t.me/showchatidbot) |
+| **MarketBaz** ⭐ | [t.me/marketbazbot](https://t.me/marketbazbot) |
+| **NBG** ⭐ | [t.me/nbgbot](https://t.me/nbgbot) |
