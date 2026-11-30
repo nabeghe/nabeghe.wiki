@@ -6,19 +6,6 @@ Welcome to my projects directory! Here you'll find a curated list of my open-sou
 
 ---
 
-## 🌟 Featured Highlights
-
-| Project | Category | Links |
-| :--- | :--- | :--- |
-| **Sezji** | 🖥️ Desktop Software | [GitHub](https://github.com/nabeghe/sezji-desktop) |
-| **TDM (Telegram Download Manager)** | 🖥️ Desktop Software | [GitHub](https://github.com/nabeghe/tdm-desktop-releases) |
-| **Dollar Runner** | 🎮 Game | [GitHub](https://github.com/nabeghe/dollar-runner) |
-| **Alpine Portal** | ⚡ JS / TypeScript | [GitHub](https://github.com/nabeghe/alpine-portal) |
-| **Tueen (Client & DB)** | 🐘 PHP Ecosystem | [Client](https://github.com/tueen/tueen) • [Database](https://github.com/tueen/database) |
-| **Fluxera** | 📱 Android App | [CafeBazaar](https://cafebazaar.ir/app/ir.herminal.app.fluxera) |
-
----
-
 ## 📂 Open-Source Projects
 
 ### 🖥️ Desktop Software & Tools
