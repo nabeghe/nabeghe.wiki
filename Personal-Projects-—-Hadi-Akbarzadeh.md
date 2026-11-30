@@ -1,6 +1,7 @@
 Here are some of my personal projects
 
 ## [Desktop Sowftwares]
+* [TDM (Telegram Download Manager)](https://github.com/nabeghe/sezji-desktop) ⭐
 * [TDM (Telegram Download Manager)](https://github.com/nabeghe/tdm-desktop-releases) ⭐
 * [Auto Copy USB](https://github.com/nabeghe/AutoCopyUSB)
 * [Material Design Pallete](https://github.com/nabeghe/MaterialDesignPallete)
@@ -8,6 +9,9 @@ Here are some of my personal projects
 ## [Android Applications]
 * [Abjad Calculator](https://cafebazaar.ir/app/ir.herminal.kit.abjad)
 * [Fluxera](https://cafebazaar.ir/app/ir.herminal.app.fluxera) ⭐
+
+## [Games]
+* [Dollar Runner](https://github.com/nabeghe/dollar-runner) ⭐
 
 ## [Game Modes]
 * [GTA5 Free Music](https://github.com/nabeghe/GTA5_FreeMusic) ⭐
@@ -38,6 +42,8 @@ Here are some of my personal projects
 * [simple-cipher](https://github.com/nabeghe/simple-cipher-php)
 * [stringer](https://github.com/nabeghe/stringer-php)
 * [tepade](https://github.com/nabeghe/tepade-php)
+* [tueen-client](https://github.com/tueen/tueen) ⭐
+* [tueen-database](https://github.com/tueen/database) ⭐
 * [traituctor](https://github.com/nabeghe/traituctor)
 * [wp-shortcodes](https://github.com/nabeghe/wp-shortcodes)
 * [yielder](https://github.com/nabeghe/yielder)
