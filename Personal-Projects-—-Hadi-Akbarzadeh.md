@@ -1,7 +1,7 @@
 Here are some of my personal projects
 
 ## [Desktop Sowftwares]
-* [TDM (Telegram Download Manager)](https://github.com/nabeghe/sezji-desktop) ⭐
+* [Sezji)](https://github.com/nabeghe/sezji-desktop) ⭐
 * [TDM (Telegram Download Manager)](https://github.com/nabeghe/tdm-desktop-releases) ⭐
 * [Auto Copy USB](https://github.com/nabeghe/AutoCopyUSB)
 * [Material Design Pallete](https://github.com/nabeghe/MaterialDesignPallete)
