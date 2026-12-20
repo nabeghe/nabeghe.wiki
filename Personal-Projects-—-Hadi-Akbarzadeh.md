@@ -11,7 +11,7 @@ Here are some of my personal open-source and closed-source projects.
 ### 🖥️ Desktop Softwares
 | Project | Repository |
 | :--- | :--- |
-| **Long Screenshot** ⭐ | [github.com/nabeghe/sezji-desktop](https://github.com/nabeghe/long-screenshot-desktop) |
+| **Long Screenshot** ⭐ | [github.com/nabeghe/long-screenshot-desktop](https://github.com/nabeghe/long-screenshot-desktop) |
 | **Sezji** ⭐ | [github.com/nabeghe/sezji-desktop](https://github.com/nabeghe/sezji-desktop) |
 | **TDM (Telegram Download Manager)** ⭐ | [github.com/nabeghe/tdm-desktop-releases](https://github.com/nabeghe/tdm-desktop-releases) |
 | **Auto Copy USB** | [github.com/nabeghe/AutoCopyUSB](https://github.com/nabeghe/AutoCopyUSB) |
